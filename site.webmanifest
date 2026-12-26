@@ -1,11 +1,11 @@
 {
-  "name": "Murilo Boscato | HR, Management & Operations",
+  "name": "Murilo Boscato | HR, Coordination & Administration",
   "short_name": "Murilo Boscato",
   "description": "Professional experience in HR, personnel coordination and administrative operations.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#f7f5f0",
-  "theme_color": "#132a3a",
+  "background_color": "#ffffff",
+  "theme_color": "#173bd1",
   "icons": [
     {
       "src": "assets/favicon.svg",

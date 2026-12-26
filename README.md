@@ -1,21 +1,16 @@
-# Murilo Boscato: HR, Management & Operations
+# Murilo Boscato
 
-Static professional portfolio at https://modenaboscato.com/ . HTML, CSS and JavaScript; no framework, package installation or build step.
-
-## Preview
-Open index.html in a browser, or run `python -m http.server 8000` from this directory.
+Professional portfolio at https://modenaboscato.com/ . Static HTML and CSS, hosted on GitHub Pages. No build step or JavaScript required by these pages.
 
 ## Pages
-- index.html: experience, work examples, résumé and contact.
-- work-sample.html: payroll preparation and workflow case.
-- samples.html: HR and operations examples.
-- 404.html: recovery page for unknown URLs.
+- index.html: work, experience and contact.
+- work-sample.html: payroll preparation case.
+- samples.html: HR and administration examples.
+- privacy.html: browsing and email contact.
+- 404.html: missing-page recovery.
 
-assets/ contains the portrait, favicon and existing public career documents. The general CV URL is retained for compatibility; the linked résumé remains HR-focused.
+Open index.html locally, or run `python -m http.server 8000` in this directory. The existing portrait and public career PDFs are retained. The linked résumé is the HR Advisor version.
 
-See DESIGN.md for visual rules, docs/CONTENT-MAINTENANCE.md for factual checks and docs/DEPLOYMENT.md for GitHub Pages setup. robots.txt, sitemap.xml and llms.txt are served from the root. llms.txt is optional and does not guarantee search visibility.
+DESIGN.md records the visual direction. The site uses a strong blue, a plain sans-serif font, one large portrait and one primary action. It makes no quantified performance claims. No analytics, contact forms or advertising code are added. robots.txt, sitemap.xml and llms.txt remain available; llms.txt is an optional navigation aid.
 
-No analytics, contact backend or cookie banner is introduced. Contact uses email links.
-
-The unused output_gemini directory (303 generated images) was removed. Other legacy files are still awaiting cleanup. Earlier versions remain in Git history; history was not rewritten.
-
+Repository cleanup is partial: output_gemini was removed in the earlier publication. Other legacy files remain on GitHub. This update does not rewrite Git history or delete additional repository files.
